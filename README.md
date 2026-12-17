@@ -1,7 +1,7 @@
 # HOSPITAL-EMERGENCY-ROOM-DASHBOARD
 An interactive monthly and yearly Excel dashboard designed to analyze hospital emergency room operations, track key performance indicators (KPIs), and identify service delays and admission trends.
 
-Key Features
+ # Key Features
 
 Easy Filters: Click on the Month and Year (2023–2024) buttons to quickly change the numbers on the screen.
 
@@ -19,7 +19,7 @@ Which Department patients went to (like Orthopedics, Cardiology, etc.)
 
 Number of patients in each Age Group (from 0–9 up to 70–100 years)
 
-Tools & Excel Skills Used
+# Tools & Excel Skills Used
 
 Microsoft Excel
 
@@ -37,7 +37,7 @@ patient_project.xlsx – The source Excel workbook containing the raw data, Pivo
 
 Hospital_ER_Dashboard.png – Snapshot of the finished dashboard.
 
-How to Use
+# How to Use
 
 Download and open patient_project.xlsx in Microsoft Excel.
 
